@@ -20,6 +20,7 @@ on:
       - develop
       - MOSIP*
       - release*
+      - sa-id-0.11.2
 
 jobs:
   build-maven-esignet-mock-services:
